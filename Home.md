@@ -42,3 +42,6 @@ Visualizar Resumo Mensal: Este caso de uso permite ao usuário visualizar um res
 
 Autenticar-se no Sistema: Este caso de uso permite que o usuário realize a autenticação no sistema por meio de credenciais válidas, garantindo que apenas usuários autorizados tenham acesso.
  
+# caso de uso mais crítico do sistema
+
+O caso de uso mais crítico do sistema de controle de gastos pessoais é Registrar Despesa, pois ele é o principal para funcionar o sistema financeiro do usuário. Por meio desse caso de uso, o usuário pode informar os dados de um gasto realizado, como valor, data, categoria e descrição permitindo que o sistema registre a despesa e atualize automaticamente os cálculos financeiros. Com essas todas informações o usuário consegue visualizar com muita mais facilidade o que foi gasto, se sobrou dinheiro e se sim até mesmo quanto sobrou e assim podendo analisar aonde pode economizar para os proximos messes. 
