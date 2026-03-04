@@ -8,4 +8,22 @@
 
 **Publico Alvo:** Clientes: Pessoas físicas interessadas em organizar suas finanças pessoais.
 Usuários: Usuário final do sistema (indivíduos que registram e acompanham seus gastos).
-Demais envolvidos/impactados: Desenvolvedores do sistema e Usuários indiretamente beneficiados,exemplo de famílias que dividem contas. 
+Demais envolvidos/impactados: Desenvolvedores do sistema e Usuários indiretamente beneficiados,exemplo de famílias que dividem contas.
+
+# Meta do usuário | Caso de Uso
+
+Controlar gastos | Registrar despesa
+
+Organizar finanças | Categorizar gastos
+
+Acompanhar renda | Registrar receita
+
+Entender para onde vai o dinheiro | Consultar relatório financeiro
+
+Evitar gastar demais | Definir limite de gastos
+
+Planejar melhor o mês | Visualizar resumo mensal
+
+Manter dados seguros | Autenticar-se no sistema
+
+ 
