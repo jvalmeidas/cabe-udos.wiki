@@ -26,4 +26,19 @@ Planejar melhor o mês | Visualizar resumo mensal
 
 Manter dados seguros | Autenticar-se no sistema
 
+# Descrição resumida dos casos de uso
+
+Registrar Despesa: Este caso de uso permite ao usuário registrar uma despesa no sistema, informando dados como valor, data, categoria e uma breve descrição do gasto.
+
+Categorizar Gastos: Este caso de uso permite ao usuário classificar suas despesas em categorias pré-definidas ou personalizadas, como alimentação, transporte, lazer, moradia, etc.
+
+Registrar Receita: Este caso de uso possibilita ao usuário registrar todas as entradas de dinheiro no sistema, como salário, rendas extras, benefícios ou outras fontes de receita.
+
+Consultar Relatório Financeiro: Este caso de uso permite ao usuário consultar relatórios financeiros gerados pelo sistema, apresentando de forma clara e visual o total de receitas, despesas e o saldo disponível
+
+Definir Limite de Gastos: Este caso de uso permite ao usuário estabelecer limites máximos de gastos, podendo definir valores por categoria ou para o mês como um todo.
+
+Visualizar Resumo Mensal: Este caso de uso permite ao usuário visualizar um resumo financeiro do mês atual, apresentando informações consolidadas como total de receitas, total de despesas e saldo final.
+
+Autenticar-se no Sistema: Este caso de uso permite que o usuário realize a autenticação no sistema por meio de credenciais válidas, garantindo que apenas usuários autorizados tenham acesso.
  
