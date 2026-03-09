@@ -46,6 +46,10 @@ Autenticar-se no Sistema: Este caso de uso permite que o usuário realize a aute
 
 O caso de uso mais crítico do sistema de controle de gastos pessoais é Registrar Despesa, pois ele é o principal para funcionar o sistema financeiro do usuário. Por meio desse caso de uso, o usuário pode informar os dados de um gasto realizado, como valor, data, categoria e descrição permitindo que o sistema registre a despesa e atualize automaticamente os cálculos financeiros. Com essas todas informações o usuário consegue visualizar com muita mais facilidade o que foi gasto, se sobrou dinheiro e se sim até mesmo quanto sobrou e assim podendo analisar aonde pode economizar para os próximos messes.
  
+<img width="625" height="807" alt="Captura de tela 2026-03-09 080328" src="https://github.com/user-attachments/assets/d1fcdf3b-c0b8-4d99-81f0-1529d6ee0e4b" />
+<img width="536" height="487" alt="Captura de tela 2026-03-09 080350" src="https://github.com/user-attachments/assets/959d792d-af7e-41b7-8f66-d5d4e9c536c3" />
+
+
 ![WhatsApp Image 2026-03-05 at 07 31 55](https://github.com/user-attachments/assets/786ea9af-8b62-4ff7-a9eb-ce0bb511fee2)
 
 
