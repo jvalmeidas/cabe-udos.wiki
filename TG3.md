@@ -5,10 +5,13 @@
 <img width="717" height="233" alt="Captura de tela 2026-03-24 083859" src="https://github.com/user-attachments/assets/e57d979b-494b-4f96-8c5d-6cb0f8b0cc9e" />
 
 **## 1. Introdução**
+
 Este documento apresenta a especificação de requisitos do Sistema de Controle de Gastos Pessoais. O objetivo do sistema é permitir que usuários registrem, organizem e acompanhem suas receitas e despesas, auxiliando no planejamento financeiro mensal.
 
 **## 2. Requisitos Funcionais**
+
 Os requisitos funcionais descrevem os serviços e funcionalidades que o sistema deve fornecer aos usuários. Estes requisitos são derivados dos casos de uso do sistema.
+
 RF01 – O sistema deve permitir que o usuário se autentique utilizando credenciais válidas.
 
 RF02 – O sistema deve permitir registrar despesas informando valor, data, categoria e descrição.
@@ -28,6 +31,7 @@ RF08 – O sistema deve permitir visualizar um resumo financeiro mensal.
 RF09 – O sistema deve atualizar automaticamente os cálculos financeiros após cada registro.
 
 **## 3. Requisitos Não Funcionais**
+
 **3.1 Segurança**
 - O acesso ao sistema deve exigir autenticação do usuário.
 - Apenas usuários autenticados podem acessar dados financeiros.
@@ -47,6 +51,7 @@ RF09 – O sistema deve atualizar automaticamente os cálculos financeiros após
 - Relatórios devem ser carregados rapidamente sem prejudicar a experiência do usuário.
 
 **## 4. Regras de Negócio**
+
 RN01 – O usuário deve estar autenticado para registrar receitas ou despesas.
 
 RN02 – O valor da despesa deve ser maior que zero.
