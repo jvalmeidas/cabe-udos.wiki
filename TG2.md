@@ -9,9 +9,12 @@
 
 
 <img width="421" height="814" alt="Captura de tela 2026-03-24 082226" src="https://github.com/user-attachments/assets/06cb36e4-c877-431f-9833-f5f6ff16fc7b" />
+
 <img width="419" height="737" alt="Captura de tela 2026-03-24 082302" src="https://github.com/user-attachments/assets/d6adf018-5234-42df-9419-2fa119427404" />
+
 <img width="436" height="823" alt="Captura de tela 2026-03-24 082315" src=
 <img width="429" height="806" alt="Captura de tela 2026-03-24 082333" src="https://github.com/user-attachments/assets/80cfb6f6-2a07-4429-a0a9-3e3f87e4771b" />
+
 "https://github.com/user-attachments/assets/edcd9a7c-c29b-472d-b66b-6dc18fb57da4" />
 
 <img width="436" height="824" alt="Captura de tela 2026-03-24 082350" src="https://github.com/user-attachments/assets/37f9d5af-2f0b-4b5a-9eec-80d42948cd00" />
