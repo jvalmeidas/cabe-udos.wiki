@@ -44,9 +44,9 @@ Cada classe possui responsabilidades específicas e bem definidas:
 Isso aumenta organização, clareza e facilidade de manutenção.
 
 
-Benefícios da aplicação dos padrões GRASP
+# Benefícios da aplicação dos padrões GRASP
 
-A utilização dos padrões GRASP proporcionou:
+**A utilização dos padrões GRASP proporcionou:**
 
 - melhor distribuição de responsabilidades;
 - maior organização estrutural;
