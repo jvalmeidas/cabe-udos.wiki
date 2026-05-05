@@ -1,6 +1,5 @@
 
-<img width="1600" height="781" alt="WhatsApp Image 2026-05-05 at 10 35 35" src="https://github.com/user-attachments/assets/15b9dc20-5e93-46c2-9454-169bf47a134e" />
-<img width="1600" height="781" alt="WhatsApp Image 2026-05-05 at 10 35 35" src="https://github.com/user-attachments/assets/15b9dc20-5e93-46c2-9454-169bf47a134e" />
+<img width="1600" height="781" alt="WhatsApp Image 2026-05-05 at 10 35 35" src="https://github.com/user-attachments/assets/15611f06-47ae-45a1-af88-12b7c9d8a95e" />
 
 # Padrões GRASP
 
