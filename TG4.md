@@ -2,149 +2,127 @@
 <img width="1600" height="788" alt="WhatsApp Image 2026-05-12 at 10 30 28" src="https://github.com/user-attachments/assets/bb9aa1b2-9df1-492c-8134-e9021ace9870" />
 
 
-# Padrões GRASP
+Descrição da Aplicação dos Padrões GRASP
 
-Os padrões GRASP (General Responsibility Assignment Software Patterns) foram utilizados no desenvolvimento do sistema de Controle de Gastos Pessoais com o objetivo de distribuir corretamente as responsabilidades entre os objetos do sistema, tornando a aplicação mais organizada, reutilizável, de fácil manutenção e com baixo acoplamento.
+Os padrões GRASP (General Responsibility Assignment Software Patterns) foram aplicados no sistema de Controle de Gastos Pessoais com o objetivo de distribuir corretamente as responsabilidades entre os objetos envolvidos no caso de uso principal “Registrar Despesa”.
 
-No caso de uso principal “Registrar Despesa”, alguns padrões GRASP foram aplicados para melhorar a estrutura do sistema e garantir uma melhor divisão das funções entre as classes.
+A utilização desses padrões contribui para a criação de um sistema mais organizado, modular, reutilizável e de fácil manutenção, seguindo boas práticas da orientação a objetos.
 
----
-
-# 1. Controller (Controlador)
+1. Controller (Controlador)
 
 O padrão GRASP Controller foi aplicado na classe :ControladorDespesa.
 
-Essa classe é responsável por receber as solicitações vindas da interface :TelaRegistrarDespesa e coordenar todo o fluxo do caso de uso “Registrar Despesa”.
+Essa classe é responsável por receber as solicitações realizadas pela interface :TelaRegistrarDespesa e coordenar todo o fluxo do caso de uso.
 
-No diagrama de sequência, o controlador recebe os dados informados pelo usuário e executa as principais operações do sistema, como:
+No diagrama de sequência, o controlador atua como intermediador entre a interface e as demais camadas do sistema, sendo responsável por:
 
-* validar os dados da despesa;
-* solicitar a criação da despesa;
-* enviar os dados para persistência;
-* retornar mensagens de sucesso para a interface.
+receber os dados da despesa informados pelo usuário;
+encaminhar os dados para processamento;
+solicitar o salvamento das informações;
+retornar mensagens de confirmação para a interface.
+Motivo da utilização
 
-## Motivo da utilização
+O padrão Controller foi utilizado para evitar que a interface gráfica possua responsabilidades de negócio, centralizando o controle do fluxo em uma classe específica.
 
-O padrão Controller foi utilizado para evitar que a interface gráfica possua regras de negócio, centralizando o controle do fluxo do sistema em uma classe específica.
+Sua utilização proporciona:
 
-Isso proporciona:
+melhor separação de responsabilidades;
+maior organização da aplicação;
+facilidade de manutenção;
+redução do acoplamento entre interface e lógica de negócio.
+2. Creator (Criador)
 
-* melhor organização do sistema;
-* separação entre interface e lógica de negócio;
-* maior facilidade de manutenção;
-* reutilização das funcionalidades.
+O padrão GRASP Creator foi aplicado na criação do objeto relacionado à despesa dentro da classe :DespesasService.
 
----
+No fluxo do sistema, o serviço recebe os dados enviados pelo controlador e executa a operação de criação da despesa antes de realizar o salvamento no repositório.
 
-# 2. Creator (Criador)
+Esse padrão é identificado no momento em que o sistema cria a nova despesa a partir das informações fornecidas pelo usuário.
 
-O padrão GRASP Creator foi aplicado no momento em que o objeto de despesa é criado no sistema.
+Motivo da utilização
 
-No diagrama, a criação ocorre através da operação:
+O padrão Creator foi utilizado porque a classe :DespesasService possui as informações necessárias para instanciar corretamente o objeto da despesa.
 
-text id="tmw3k2"
-create(dadosDespesa)
+Sua utilização permite:
 
+melhor distribuição de responsabilidades;
+organização da lógica de criação dos objetos;
+redução de dependências desnecessárias;
+maior clareza estrutural no sistema.
+3. Information Expert (Especialista em Informação)
 
-A responsabilidade de criação foi atribuída ao :ControladorDespesa, pois ele possui todas as informações necessárias para instanciar o objeto relacionado à despesa.
+O padrão Information Expert foi aplicado nas classes responsáveis pelo processamento e armazenamento das informações financeiras.
 
-## Motivo da utilização
+A classe de serviço manipula os dados da despesa, como:
 
-Esse padrão foi utilizado porque o controlador já manipula os dados recebidos da interface e possui conhecimento suficiente para criar corretamente o objeto.
+valor;
+categoria;
+descrição;
+data do gasto.
 
-A aplicação desse padrão permite:
+Como essas informações pertencem diretamente ao domínio da despesa, a responsabilidade de tratá-las foi atribuída às classes que possuem conhecimento sobre esses dados.
 
-* distribuição correta das responsabilidades;
-* redução de dependências entre objetos;
-* melhor organização da modelagem orientada a objetos.
-
----
-
-# 3. Information Expert (Especialista em Informação)
-
-O padrão Information Expert foi aplicado ao objeto responsável pelas informações financeiras da despesa.
-
-A classe relacionada à despesa possui os dados necessários para armazenar:
-
-* valor;
-* categoria;
-* descrição;
-* data do gasto.
-
-Dessa forma, ela se torna a responsável natural por manipular essas informações.
-
-## Motivo da utilização
+Motivo da utilização
 
 Esse padrão foi utilizado para garantir que cada responsabilidade seja atribuída ao objeto que possui as informações necessárias para executá-la.
 
-Isso melhora:
+Isso proporciona:
 
-* a coesão das classes;
-* a organização interna do sistema;
-* a clareza da modelagem.
-
----
-
-# 4. Low Coupling (Baixo Acoplamento)
+maior coesão das classes;
+melhor organização do sistema;
+facilidade de entendimento da modelagem.
+4. Low Coupling (Baixo Acoplamento)
 
 O sistema foi estruturado utilizando o princípio de baixo acoplamento entre os objetos.
 
-Cada classe possui uma função específica e se comunica apenas com os elementos necessários.
+Cada classe possui uma responsabilidade específica e se comunica apenas com os componentes necessários para executar sua função.
 
-Por exemplo:
+Exemplos observados no diagrama:
 
-* a interface não acessa diretamente o banco de dados;
-* o banco de dados não possui contato direto com o usuário;
-* o controlador atua como intermediador das operações.
+a interface não acessa diretamente o banco de dados;
+o controlador não realiza operações de persistência diretamente;
+o salvamento é delegado ao RepositorioDespesa;
+o acesso ao banco é realizado pela camada DAO.
+Motivo da utilização
 
-## Motivo da utilização
-
-O padrão Low Coupling foi utilizado para reduzir dependências excessivas entre as classes.
+O padrão Low Coupling foi utilizado para reduzir a dependência entre as classes do sistema.
 
 Isso facilita:
 
-* futuras alterações no sistema;
-* manutenção do código;
-* substituição de componentes;
-* evolução da aplicação.
-
----
-
-# 5. High Cohesion (Alta Coesão)
+manutenção do código;
+alterações futuras;
+substituição de componentes;
+evolução da aplicação sem impactos excessivos.
+5. High Cohesion (Alta Coesão)
 
 O sistema também foi desenvolvido seguindo o princípio de alta coesão.
 
-Cada objeto possui responsabilidades bem definidas:
+Cada objeto possui responsabilidades bem definidas dentro da aplicação:
 
-* :TelaRegistrarDespesa → interação com o usuário;
-* :ControladorDespesa → controle do fluxo do caso de uso;
-* :DespesasService → processamento da lógica da despesa;
-* :RepositorioDespesa → persistência dos dados;
-* :BancoDeDados → armazenamento das informações.
+:TelaRegistrarDespesa → interação com o usuário;
+:ControladorDespesa → controle do fluxo do caso de uso;
+:DespesasService → processamento das regras relacionadas às despesas;
+RepositorioDespesa → persistência das despesas;
+despesasDAO → comunicação com o banco de dados.
+Motivo da utilização
 
-## Motivo da utilização
-
-Esse padrão foi utilizado para manter as responsabilidades organizadas e específicas dentro de cada classe.
+O padrão High Cohesion foi utilizado para manter cada classe focada em uma única responsabilidade.
 
 Isso proporciona:
 
-* maior clareza estrutural;
-* código mais limpo;
-* facilidade de entendimento;
-* simplificação da manutenção do sistema.
+maior clareza estrutural;
+código mais organizado;
+facilidade de manutenção;
+melhor reutilização das classes.
+Conclusão
 
----
+A aplicação dos padrões GRASP no sistema de Controle de Gastos Pessoais permitiu distribuir corretamente as responsabilidades entre os objetos envolvidos no caso de uso “Registrar Despesa”.
 
-# Conclusão
+Com a utilização desses padrões, o sistema tornou-se:
 
-A utilização dos padrões GRASP no sistema de Controle de Gastos Pessoais permitiu uma distribuição adequada das responsabilidades entre os objetos envolvidos no caso de uso “Registrar Despesa”.
+mais organizado;
+modular;
+reutilizável;
+escalável;
+mais fácil de manter e evoluir futuramente.
 
-Com isso, o sistema se tornou:
-
-* mais organizado;
-* mais modular;
-* mais reutilizável;
-* mais fácil de manter;
-* mais escalável para futuras melhorias.
-
-Além disso, a aplicação dos padrões contribuiu para uma modelagem orientada a objetos mais correta e alinhada às boas práticas de Engenharia de Software
+Além disso, os padrões contribuíram para uma modelagem orientada a objetos mais adequada, alinhada às boas práticas da Engenharia de Software e ao desenvolvimento de sistemas de qualidade.
