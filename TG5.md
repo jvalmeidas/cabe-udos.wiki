@@ -1,4 +1,47 @@
-<img width="990" height="713" alt="image" src="https://github.com/user-attachments/assets/4fa673a5-35bd-4fc1-bde8-616aaa17e177" />
+
+<img width="1192" height="762" alt="image" src="https://github.com/user-attachments/assets/2f60135a-2704-4166-bd2b-2d19cec42db5" />
+
+## Descrição dos Componentes
+## InterfaceUsuario
+
+O componente **InterfaceUsuario** é responsável pela interação entre o usuário e o sistema. Seu papel é permitir o acesso às funcionalidades disponíveis, como autenticação, gerenciamento financeiro, consulta de relatórios e acompanhamento de limites de gastos.
+
+---
+
+## Autenticador
+
+O componente **Autenticador** é responsável por validar as credenciais dos usuários e controlar o acesso seguro ao sistema. Seu papel é garantir que apenas usuários autenticados possam acessar as funcionalidades financeiras da aplicação.
+
+---
+
+## GerenciadorFinanceiro
+
+O componente **GerenciadorFinanceiro** é o núcleo principal do sistema. Seu papel é realizar o gerenciamento das receitas, despesas, saldo financeiro e cálculos automáticos relacionados às movimentações financeiras dos usuários.
+
+---
+
+## GerenciadorCategorias
+
+O componente **GerenciadorCategorias** é responsável pelo gerenciamento das categorias financeiras utilizadas no sistema. Seu papel é permitir a organização e classificação das transações em categorias pré-definidas ou personalizadas.
+
+---
+
+## GerenciadorRelatorios
+
+O componente **GerenciadorRelatorios** é responsável pela geração de relatórios e resumos financeiros. Seu papel é consolidar informações de receitas, despesas e saldo para apresentar análises financeiras ao usuário.
+
+---
+
+## GerenciadorLimites
+
+O componente **GerenciadorLimites** é responsável pelo controle de limites de gastos definidos pelo usuário. Seu papel é monitorar despesas e auxiliar no acompanhamento financeiro com base nos limites estabelecidos.
+
+---
+
+## SGBD
+
+O componente **SGBD** é responsável pelo armazenamento persistente das informações do sistema. Seu papel é armazenar, recuperar e gerenciar dados relacionados a usuários, transações, categorias, limites e relatórios financeiros.
+
 
 ## Conexões entre Componentes
 
@@ -26,9 +69,9 @@ O componente **InterfaceUsuario** atua como requerente ao permitir que o usuári
 
 ---
 
-### GerenciadorFinanceiro e Categorias
+### GerenciadorFinanceiro e GerenciadorCategorias
 
-O componente **GerenciadorFinanceiro** atua como requerente, pois depende das categorias para organizar e classificar receitas e despesas registradas no sistema. O componente **Categorias** atua como provedor, fornecendo os serviços de gerenciamento e disponibilização das categorias financeiras.
+O componente **GerenciadorFinanceiro** atua como requerente, pois depende das categorias para organizar e classificar receitas e despesas registradas no sistema. O componente **GerenciadorCategorias** atua como provedor, fornecendo os serviços de gerenciamento e disponibilização das categorias financeiras.
 
 ---
 
@@ -62,9 +105,9 @@ O componente **GerenciadorLimites** atua como requerente ao armazenar e recupera
 
 ---
 
-### Categorias e SGBD
+### GerenciadorCategorias e SGBD
 
-O componente **Categorias** atua como requerente ao necessitar armazenar e consultar categorias financeiras cadastradas no sistema. O componente **SGBD** atua como provedor, oferecendo os serviços de armazenamento e recuperação dessas informações.
+O componente **GerenciadorCategorias** atua como requerente ao necessitar armazenar e consultar categorias financeiras cadastradas no sistema. O componente **SGBD** atua como provedor, oferecendo os serviços de armazenamento e recuperação dessas informações.
 
 ---
 
