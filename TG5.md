@@ -1,7 +1,8 @@
 
 <img width="1192" height="762" alt="image" src="https://github.com/user-attachments/assets/2f60135a-2704-4166-bd2b-2d19cec42db5" />
 
-## Descrição dos Componentes
+# --- Descrição dos Componentes ---
+
 ## InterfaceUsuario
 
 O componente **InterfaceUsuario** é responsável pela interação entre o usuário e o sistema. Seu papel é permitir o acesso às funcionalidades disponíveis, como autenticação, gerenciamento financeiro, consulta de relatórios e acompanhamento de limites de gastos.
@@ -42,8 +43,9 @@ O componente **GerenciadorLimites** é responsável pelo controle de limites de 
 
 O componente **SGBD** é responsável pelo armazenamento persistente das informações do sistema. Seu papel é armazenar, recuperar e gerenciar dados relacionados a usuários, transações, categorias, limites e relatórios financeiros.
 
+---
 
-## Conexões entre Componentes
+# --- Conexões entre Componentes ---
 
 ### InterfaceUsuario e Autenticador
 
