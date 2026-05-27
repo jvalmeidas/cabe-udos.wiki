@@ -16,19 +16,19 @@ Este documento apresenta o Diagrama de Pacotes do sistema de *Controle de Gastos
 
 O sistema foi estruturado em quatro camadas, cada uma com responsabilidades bem definidas:
 
-### Apresentação
+## Apresentação
 Responsável pela interação direta com o usuário. Contém as interfaces gráficas do sistema:
 - *UIAutenticar* – tela de login e autenticação do usuário
 - *UIRegistrarDespesa* – tela para registro de despesas
 - *UIRelatorio* – tela de visualização de relatórios financeiros
 
-### Aplicação
+## Aplicação
 Responsável por receber as requisições da camada de Apresentação e coordenar o fluxo de cada caso de uso, aplicando o padrão GRASP Controller:
 - *ControladorAutenticacao* – coordena o fluxo de autenticação, dependendo do pacote Usuario
 - *ControladorDespesa* – coordena o registro de despesas, dependendo dos pacotes Despesa e Categoria
 - *ControladorRelatorio* – coordena a geração de relatórios, dependendo dos pacotes Relatorio, Despesa e Usuario
 
-### Negócio
+## Negócio
 Contém as entidades e regras de negócio do sistema, aplicando os padrões GRASP Information Expert e High Cohesion:
 - *Usuario* – representa o usuário autenticado no sistema
 - *Despesa* – representa uma despesa registrada, com valor, data, categoria e descrição
