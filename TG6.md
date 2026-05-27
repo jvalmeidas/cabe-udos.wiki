@@ -16,7 +16,7 @@ Este documento apresenta o Diagrama de Pacotes do sistema de *Controle de Gastos
 
 O sistema foi estruturado em quatro camadas, cada uma com responsabilidades bem definidas:
 
-## Responsavel
+## Apresentacao
 Responsável pela interação direta com o usuário. Contém as interfaces gráficas do sistema:
 - *UIAutenticar* – tela de login e autenticação do usuário
 - *UIRegistrarDespesa* – tela para registro de despesas
