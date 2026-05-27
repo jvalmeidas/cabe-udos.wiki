@@ -28,7 +28,7 @@ Responsável por receber as requisições da camada de Apresentação e coordena
 - *ControladorDespesa* – coordena o registro de despesas, dependendo dos pacotes Despesa e Categoria
 - *ControladorRelatorio* – coordena a geração de relatórios, dependendo dos pacotes Relatorio, Despesa e Usuario
 
-## OI
+## Negocio
 Contém as entidades e regras de negócio do sistema, aplicando os padrões GRASP Information Expert e High Cohesion:
 - *Usuario* – representa o usuário autenticado no sistema
 - *Despesa* – representa uma despesa registrada, com valor, data, categoria e descrição
